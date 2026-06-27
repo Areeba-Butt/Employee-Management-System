@@ -15,7 +15,7 @@ app.use('/api/employee', employeeRoutes);
 app.use('/api/auth', authRoutes);
 app.use('/api/login', loginRoutes);
 app.use('/api/attendance', attendanceRoutes);
-const PORT = process.env.PORT;
+const PORT = process.env.PORT || 4000;
 app.listen(PORT, () => {
     console.log(`Database is running on ${PORT}`)
 })
