@@ -1,0 +1,178 @@
+/* Attendance Dashboard CSS */
+
+.attendance-container {
+  min-height: 90vh;
+  padding-top: 40px;
+  padding-bottom: 60px;
+  background: #f8f9fa;
+  color: #212529;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+[data-bs-theme="dark"] .attendance-container,
+@media (prefers-color-scheme: dark) {
+  .attendance-container {
+    background: #0d0c15;
+    color: #f3f4f6;
+  }
+}
+
+.attendance-card {
+  border: none;
+  border-radius: 20px;
+  background: #ffffff;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+}
+
+[data-bs-theme="dark"] .attendance-card,
+@media (prefers-color-scheme: dark) {
+  .attendance-card {
+    background: #151421;
+    border: 1px solid rgba(255, 255, 255, 0.06);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+  }
+}
+
+/* Badge styling */
+.status-badge {
+  padding: 8px 16px;
+  border-radius: 50px;
+  font-weight: 600;
+  font-size: 0.85rem;
+}
+
+.badge-present {
+  background-color: rgba(40, 167, 69, 0.12);
+  color: #28a745;
+}
+
+.badge-late {
+  background-color: rgba(255, 193, 7, 0.12);
+  color: #ffc107;
+}
+
+.badge-leave {
+  background-color: rgba(220, 53, 69, 0.12);
+  color: #dc3545;
+}
+
+/* Stats Cards */
+.stat-box {
+  border-radius: 16px;
+  padding: 24px;
+  border: none;
+  background: #ffffff;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.03);
+  transition: transform 0.3s ease;
+}
+
+[data-bs-theme="dark"] .stat-box,
+@media (prefers-color-scheme: dark) {
+  .stat-box {
+    background: #1c1a2e;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+  }
+}
+
+.stat-box:hover {
+  transform: translateY(-5px);
+}
+
+.stat-icon {
+  font-size: 2.2rem;
+  margin-bottom: 12px;
+}
+
+.stat-value {
+  font-size: 2.5rem;
+  font-weight: 800;
+  line-height: 1;
+  margin-bottom: 4px;
+}
+
+.stat-title {
+  color: #6c757d;
+  font-weight: 600;
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+/* Log list / table styling */
+.logs-table {
+  border-collapse: separate;
+  border-spacing: 0 10px;
+}
+
+.logs-table thead th {
+  border-bottom: none;
+  color: #6c757d;
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: 0.8rem;
+  letter-spacing: 0.5px;
+}
+
+.logs-table tbody tr {
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.02);
+  border-radius: 10px;
+  transition: all 0.2s ease;
+}
+
+[data-bs-theme="dark"] .logs-table tbody tr,
+@media (prefers-color-scheme: dark) {
+  .logs-table tbody tr {
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
+  }
+}
+
+.logs-table tbody tr:hover {
+  transform: scale(1.005);
+}
+
+.logs-table tbody td {
+  border: none;
+  padding: 16px;
+  background-color: #ffffff;
+}
+
+[data-bs-theme="dark"] .logs-table tbody td,
+@media (prefers-color-scheme: dark) {
+  .logs-table tbody td {
+    background-color: #151421;
+  }
+}
+
+.logs-table tbody td:first-child {
+  border-top-left-radius: 12px;
+  border-bottom-left-radius: 12px;
+}
+
+.logs-table tbody td:last-child {
+  border-top-right-radius: 12px;
+  border-bottom-right-radius: 12px;
+}
+
+/* pulse animation for active check-in indicator */
+.pulse-indicator {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background-color: #28a745;
+  box-shadow: 0 0 0 rgba(40, 167, 69, 0.4);
+  animation: pulse 2s infinite;
+  margin-right: 8px;
+}
+
+@keyframes pulse {
+  0% {
+    box-shadow: 0 0 0 0 rgba(40, 167, 69, 0.7);
+  }
+  70% {
+    box-shadow: 0 0 0 10px rgba(40, 167, 69, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(40, 167, 69, 0);
+  }
+}

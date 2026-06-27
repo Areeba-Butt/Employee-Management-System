@@ -1,0 +1,230 @@
+/* Employee Directory Premium Styles */
+
+.employees-container {
+  min-height: 90vh;
+  padding-top: 40px;
+  padding-bottom: 60px;
+  background: #f8f9fa;
+  color: #212529;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+/* Dark Mode */
+[data-bs-theme="dark"] .employees-container {
+  background: #0d0c15;
+  color: #f3f4f6;
+}
+
+@media (prefers-color-scheme: dark) {
+  .employees-container {
+    background: #0d0c15;
+    color: #f3f4f6;
+  }
+}
+
+/* Tab filter button styling */
+.filter-pill {
+  padding: 8px 18px;
+  border-radius: 50px;
+  border: 1px solid #dee2e6;
+  background: #ffffff;
+  color: #495057;
+  font-weight: 500;
+  font-size: 0.9rem;
+  transition: all 0.2s ease;
+  margin-right: 8px;
+  margin-bottom: 8px;
+}
+
+[data-bs-theme="dark"] .filter-pill {
+  background: #151421;
+  border-color: rgba(255, 255, 255, 0.08);
+  color: #b3b2c9;
+}
+
+@media (prefers-color-scheme: dark) {
+  .filter-pill {
+    background: #151421;
+    border-color: rgba(255, 255, 255, 0.08);
+    color: #b3b2c9;
+  }
+}
+
+.filter-pill:hover {
+  border-color: #aa3bff;
+  color: #aa3bff;
+}
+
+.filter-pill.active {
+  background: #aa3bff;
+  border-color: #aa3bff;
+  color: #ffffff;
+  box-shadow: 0 4px 12px rgba(170, 59, 255, 0.2);
+}
+
+/* Toggle view buttons */
+.view-toggle-btn {
+  border-radius: 50px;
+  padding: 8px 16px;
+  font-weight: 600;
+}
+
+/* Card Styling */
+.emp-card-premium {
+  border: none;
+  border-radius: 20px;
+  background: #ffffff;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.04);
+  transition: all 0.3s cubic-bezier(0.165, 0.84, 0.44, 1);
+  overflow: hidden;
+}
+
+[data-bs-theme="dark"] .emp-card-premium {
+  background: #151421;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+@media (prefers-color-scheme: dark) {
+  .emp-card-premium {
+    background: #151421;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+  }
+}
+
+.emp-card-premium:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 35px rgba(170, 59, 255, 0.08);
+}
+
+/* User Avatar Circle */
+.emp-avatar-circle {
+  width: 65px;
+  height: 65px;
+  border-radius: 50%;
+  font-weight: 700;
+  font-size: 1.6rem;
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  background: linear-gradient(135deg, #aa3bff 0%, #60a5fa 100%);
+}
+
+/* Rank Badges */
+.rank-badge-pill {
+  font-size: 0.8rem;
+  font-weight: 600;
+  padding: 6px 12px;
+  border-radius: 50px;
+  display: inline-block;
+  margin-bottom: 15px;
+}
+
+.rank-badge-hr {
+  background-color: rgba(170, 59, 255, 0.1);
+  color: #c084fc;
+}
+
+.rank-badge-manager {
+  background-color: rgba(245, 158, 11, 0.1);
+  color: #f59e0b;
+}
+
+.rank-badge-engineer {
+  background-color: rgba(59, 130, 246, 0.1);
+  color: #3b82f6;
+}
+
+.rank-badge-developer {
+  background-color: rgba(16, 185, 129, 0.1);
+  color: #10b981;
+}
+
+/* Employee Info */
+.emp-info-line {
+  font-size: 0.92rem;
+  color: #4b5563;
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center;
+}
+
+[data-bs-theme="dark"] .emp-info-line {
+  color: #9ca3af;
+}
+
+@media (prefers-color-scheme: dark) {
+  .emp-info-line {
+    color: #9ca3af;
+  }
+}
+
+.emp-info-line span.icon {
+  font-size: 1.1rem;
+  margin-right: 10px;
+  display: inline-block;
+  opacity: 0.85;
+}
+
+/* Card Footer */
+.emp-card-footer {
+  background-color: transparent !important;
+  border-top: 1px solid rgba(0, 0, 0, 0.04) !important;
+  padding-top: 20px !important;
+  margin-top: 15px;
+}
+
+[data-bs-theme="dark"] .emp-card-footer {
+  border-top-color: rgba(255, 255, 255, 0.05) !important;
+}
+
+@media (prefers-color-scheme: dark) {
+  .emp-card-footer {
+    border-top-color: rgba(255, 255, 255, 0.05) !important;
+  }
+}
+
+.btn-emp-edit,
+.btn-emp-delete {
+  border-radius: 50px;
+  font-weight: 600;
+  font-size: 0.85rem;
+  padding: 8px 20px;
+}
+
+/* Table Layout */
+.emp-table-card {
+  border: none;
+  border-radius: 20px;
+  background: #ffffff;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.04);
+}
+
+[data-bs-theme="dark"] .emp-table-card {
+  background: #151421;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+@media (prefers-color-scheme: dark) {
+  .emp-table-card {
+    background: #151421;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+  }
+}
+
+.table-avatar-circle {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #aa3bff 0%, #60a5fa 100%);
+}
