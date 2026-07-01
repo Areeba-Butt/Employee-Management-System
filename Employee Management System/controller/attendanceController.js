@@ -3,6 +3,7 @@ const Employee = require('../models/employees');
 
 // Check in an employee for today
 exports.checkInEmployee = async (req, res) => {
+    //validate request body
     try {
         const { employeeId, notes } = req.body;
 
